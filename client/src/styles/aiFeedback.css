@@ -1,0 +1,181 @@
+.feedback-panel {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  border-radius: 12px;
+  border: 1.5px solid #e2e8f0;
+  background: #ffffff;
+}
+
+.feedback-correct {
+  border-color: #10b981;
+  background: #f0fdf4;
+}
+
+.feedback-wrong {
+  border-color: #f43f5e;
+  background: #fff1f2;
+}
+
+.feedback-status-badge {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.feedback-correct .feedback-status-badge { color: #047857; }
+.feedback-wrong .feedback-status-badge { color: #be123c; }
+
+.feedback-block {
+  margin-top: 0.9rem;
+  color: #1e293b;
+  line-height: 1.55;
+}
+
+.feedback-block h4 {
+  margin: 0 0 0.35rem 0;
+  font-size: 0.95rem;
+  color: #0f172a;
+}
+
+.concept-box {
+  background: #ffffff;
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #4f46e5;
+}
+
+.toggle-breakdown-btn {
+  background: transparent;
+  border: 1px solid #cbd5e1;
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #334155;
+}
+
+.breakdown-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.breakdown-item {
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  font-size: 0.92rem;
+}
+
+.breakdown-right {
+  border-color: #10b981;
+  background: #ecfdf5;
+}
+
+.breakdown-wrong {
+  border-color: #f43f5e;
+  background: #ffe4e6;
+}
+
+/* Remedial Practice Section */
+.remedial-section {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+}
+
+.remedial-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.remedial-score-pill {
+  background: #eef2ff;
+  color: #3730a3;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+.remedial-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.remedial-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.diff-badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.diff-easy { background: #dcfce7; color: #166534; }
+.diff-medium { background: #fef3c7; color: #92400e; }
+.diff-examlevel { background: #fee2e2; color: #991b1b; }
+
+.remedial-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 640px) {
+  .remedial-options { grid-template-columns: 1fr; }
+}
+
+.remedial-opt-btn {
+  text-align: left;
+  padding: 0.65rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.remedial-opt-btn:hover:not(:disabled) {
+  border-color: #4f46e5;
+  background: #eef2ff;
+}
+
+.opt-correct {
+  border-color: #10b981 !important;
+  background: #dcfce7 !important;
+  color: #065f46;
+}
+
+.opt-wrong {
+  border-color: #f43f5e !important;
+  background: #ffe4e6 !important;
+  color: #9f1239;
+}
+
+.remedial-explanation {
+  margin-top: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.exp-ok { background: #ecfdf5; color: #065f46; }
+.exp-warn { background: #fff1f2; color: #9f1239; }
