@@ -1,5 +1,5 @@
 import dns from "node:dns";
-dns.setDefaultResultOrder("ipv4first");
+// dns.setDefaultResultOrder("ipv4first");
 
 import { GoogleGenAI } from "@google/genai";
 import { feedbackResponseSchema } from "./schema.js";
@@ -54,7 +54,7 @@ Status: ${isCorrect ? "CORRECT" : "WRONG"}
       temperature: 0.3,
       responseMimeType: "application/json",
       responseSchema: feedbackResponseSchema,
-      abortSignal: AbortSignal.timeout(45000)
+      abortSignal: AbortSignal.timeout(90000)
     }
   });
 
